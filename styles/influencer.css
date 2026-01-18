@@ -1,4 +1,23 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
 
+header{
+max-width: 1440px;
+margin: 0 auto;
+justify-content: space-between;
+padding: 50px 20px;
+}
+.container{
+    width: 475px;
+    height: 475px;
+    background-image: url("../images/Circle\ design.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    display: flex;
+    justify-content: center;
+}
 
 .poppins-thin-font{
   font-family: "Poppins", sans-serif;
@@ -8,26 +27,202 @@
 /* share styles */
 .display-flex{
     display: flex;
-    gap: 34px;
-   
+    margin-top: 20px ;
+     
+}
+.container{
+    max-width: 440px;
+    height: 400px;
+    margin-top: 80px;
+    
 }
 
 /* navbar related styles */
 .brand{
     color: rgba(58, 58, 58, 1); 
-    
+   
 }
 .navbar{
     justify-content: space-between;
-     padding: 20px 100px;
-    
+    padding: 20px 100px;
+    width: 80%;
+    margin: 0 auto;
+    cursor: pointer;     
 }
-
-
 .nav-links {
     display: flex;
     list-style: none;
     gap: 34px;
     color:rgba(58, 58, 58, 1);
     font-weight: 600;
+}
+/* banner related containt */
+.banner-containt {
+     max-width: 582px;
+    padding: 80px;
+    font-weight: 700;
+    margin-top: 145px;
+    
+}
+.banner-driscription{
+    font-weight: 600;
+    font-weight: 600;
+    font-size: 16px;
+    color: rgba(58, 58, 58, 1);
+    margin-bottom: 16px;
+}
+.btn-primary{
+    background-color: rgba(224, 44, 109, 1);
+    border: none;
+    color: white;
+    padding: 10px 24px 10px 24px;
+    border-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;   
+}
+
+
+#banner{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+}
+#banner .main-image img{
+    max-width: 440px;
+}
+.banner-title{
+    margin-bottom: 16px;
+    font-size: bold;
+
+}
+/* sponsor-logos-container */
+.sponsor-logos-container{
+    width: 100%;
+    display: flex;
+   justify-content: center;  
+    margin-bottom: 69px;
+    gap: 60px;
+    /* border: 1px solid red; */
+    padding: 30px;
+}
+
+/* popular-collection-card-items */
+.popular-collection-title{
+    text-align: center;
+    color: rgba(58, 58, 58, 1);
+    font-weight: 700;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+.popular-collection-card-container{
+    max-width: 1047px;
+    margin: 0 auto;
+     display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.collection-container{
+    max-width: 330px;
+    height: auto;
+    padding: 17px 15px;
+    cursor: pointer;
+    box-shadow: 0 0 30px 0 rgba(0,0,0,0.16);
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+
+.card-name{
+    font-size: 28px;
+    font-style: Medium;
+     font-weight: 500;
+}
+.card-price{
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.rating-container{
+    display: flex;
+    gap: 10px;
+}
+.card-description{
+    margin-bottom: 30px;
+    font-style: Bold;
+    color: grey; 
+    font-weight: 700;
+}
+.rating-count{
+ color: rgba(94, 99, 102, 1);
+ font-style: Bold;
+ font-weight: 700;
+ 
+}
+.arrow-icon{
+    color: rgba(224, 44, 109, 0.87);
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    max-width: 1045px;
+    margin: 0 auto;
+    margin-top: 50px;
+    font-style: Bold;
+    font-weight: 700;
+    /* font-size: 16px; */
+    cursor: pointer;
+    gap: 6px;
+}
+
+.featured-products{
+    display: flex;
+    max-width: 1045px;
+    margin: 0 auto;
+    margin-top: 100px;
+    gap: 96px;
+    cursor: pointer;
+}
+
+.featured-products-header{
+    color: rgba(10, 8, 38, 1);
+    font-style: Bold;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+.featured-title{
+    color: rgba(108, 108, 108, 1);
+    font-style: Bold;
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+/* footer container */
+.footer-container{
+    background: rgba(10, 8, 38, 1);
+    margin-top: 100px;   
+    /* height: 239px; */
+    margin: o auto;
+    text-align: center;
+    padding: 40px;
+    /* border: 1px solid red; */
+}
+.footer-header{
+    margin-top: 50px;
+    font-style: Bold;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.footer-copyright{
+ font-style: Bold;
+ font-size: 14px;
+ font-weight: 700;
+ margin-bottom: 10px;
+}
+.footer-social-icon img{
+margin-top: 17px;
+ /* gap: 16px; */
+ margin-left: 16px;
+ cursor: pointer;
 }
